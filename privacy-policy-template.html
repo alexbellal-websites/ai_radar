@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - AI Radar</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 {
+            color: #6366f1;
+            border-bottom: 3px solid #6366f1;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #4f46e5;
+            margin-top: 30px;
+        }
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        .highlight {
+            background: #f0f9ff;
+            padding: 15px;
+            border-left: 4px solid #6366f1;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Politique de Confidentialité - AI Radar</h1>
+    <p class="last-updated">Dernière mise à jour : [DATE]</p>
+
+    <h2>1. Introduction</h2>
+    <p>
+        AI Radar ("nous", "notre", "l'extension") respecte votre vie privée. Cette politique de confidentialité 
+        explique comment nous collectons, utilisons et protégeons vos données lorsque vous utilisez notre extension 
+        Chrome.
+    </p>
+
+    <h2>2. Données collectées</h2>
+    <div class="highlight">
+        <strong>Nous ne collectons AUCUNE donnée personnelle identifiable.</strong>
+    </div>
+    
+    <h3>2.1 Données anonymes collectées</h3>
+    <p>L'extension collecte uniquement les données suivantes, toutes anonymisées :</p>
+    <ul>
+        <li><strong>Fingerprint anonyme</strong> : Un identifiant unique généré localement à partir de :
+            <ul>
+                <li>User-Agent du navigateur (anonymisé)</li>
+                <li>Résolution d'écran</li>
+                <li>Fuseau horaire</li>
+                <li>ID local unique stocké dans votre navigateur</li>
+            </ul>
+            Ce fingerprint est hashé avec SHA-256 et ne peut pas être utilisé pour vous identifier personnellement.
+        </li>
+        <li><strong>Votes</strong> : Vos choix de vote ("IA" ou "pas IA") associés uniquement au fingerprint anonyme</li>
+        <li><strong>Identifiants de contenu</strong> : Identifiants techniques du contenu voté (URL d'image, ID vidéo, hash de texte)</li>
+    </ul>
+
+    <h3>2.2 Données NON collectées</h3>
+    <p>Nous ne collectons <strong>PAS</strong> :</p>
+    <ul>
+        <li>Votre adresse IP</li>
+        <li>Votre nom ou email</li>
+        <li>Votre localisation précise</li>
+        <li>Votre historique de navigation</li>
+        <li>Des cookies de tracking</li>
+        <li>Toute autre donnée personnelle</li>
+    </ul>
+
+    <h2>3. Utilisation des données</h2>
+    <p>Les données collectées sont utilisées uniquement pour :</p>
+    <ul>
+        <li>Compter les votes sur le contenu</li>
+        <li>Empêcher le vote multiple (anti-spam)</li>
+        <li>Calculer les statistiques agrégées de consensus</li>
+        <li>Déterminer si un contenu doit être flouté selon le seuil de consensus</li>
+    </ul>
+
+    <h2>4. Stockage des données</h2>
+    <p>
+        Les données sont stockées dans <strong>Supabase</strong>, un service d'hébergement de base de données 
+        conforme au RGPD. Les données sont stockées de manière sécurisée et chiffrée.
+    </p>
+    <p>
+        <strong>Localement</strong> : Un ID utilisateur unique est stocké dans le stockage local de Chrome 
+        (chrome.storage.local) et reste sur votre appareil.
+    </p>
+
+    <h2>5. Partage des données</h2>
+    <p>
+        Nous ne vendons, ne louons, ni ne partageons vos données avec des tiers. Les données sont utilisées 
+        uniquement pour le fonctionnement de l'extension et le calcul des statistiques de consensus communautaire.
+    </p>
+
+    <h2>6. Vos droits</h2>
+    <p>Conformément au RGPD, vous avez le droit de :</p>
+    <ul>
+        <li><strong>Accès</strong> : Demander quelles données sont stockées (via votre fingerprint)</li>
+        <li><strong>Suppression</strong> : Demander la suppression de vos votes (contactez-nous avec votre fingerprint)</li>
+        <li><strong>Portabilité</strong> : Obtenir une copie de vos données</li>
+    </ul>
+    <p>
+        <strong>Note</strong> : Comme nous n'avons pas de moyen de vous identifier personnellement, 
+        vous devrez nous fournir votre fingerprint pour exercer ces droits.
+    </p>
+
+    <h2>7. Sécurité</h2>
+    <p>
+        Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos données :
+    </p>
+    <ul>
+        <li>Chiffrement des données en transit (HTTPS)</li>
+        <li>Hashage SHA-256 des fingerprints</li>
+        <li>Stockage sécurisé dans Supabase</li>
+        <li>Aucune transmission de données personnelles</li>
+    </ul>
+
+    <h2>8. Cookies et technologies similaires</h2>
+    <p>
+        L'extension n'utilise <strong>pas de cookies</strong> ni de technologies de tracking similaires.
+    </p>
+
+    <h2>9. Modifications de cette politique</h2>
+    <p>
+        Nous pouvons mettre à jour cette politique de confidentialité occasionnellement. La date de dernière 
+        mise à jour est indiquée en haut de cette page. Nous vous encourageons à consulter régulièrement 
+        cette page pour rester informé.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+        Pour toute question concernant cette politique de confidentialité ou pour exercer vos droits, 
+        contactez-nous à : <strong>[VOTRE EMAIL OU URL DE CONTACT]</strong>
+    </p>
+
+    <h2>11. Conformité</h2>
+    <p>
+        Cette extension est conforme au :
+    </p>
+    <ul>
+        <li>Règlement Général sur la Protection des Données (RGPD - UE)</li>
+        <li>California Consumer Privacy Act (CCPA - USA)</li>
+        <li>Politiques du Chrome Web Store</li>
+    </ul>
+
+    <div class="highlight" style="margin-top: 40px;">
+        <p><strong>En utilisant AI Radar, vous acceptez cette politique de confidentialité.</strong></p>
+    </div>
+</body>
+</html>
+
